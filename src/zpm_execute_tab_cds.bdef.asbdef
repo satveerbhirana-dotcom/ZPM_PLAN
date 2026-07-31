@@ -1,0 +1,20 @@
+managed implementation in class zbp_pm_execute_tab_cds unique;
+strict ( 2 );
+
+define behavior for ZPM_EXECUTE_TAB_CDS //alias <alias_name>
+persistent table zpm_execute_tab
+lock master
+authorization master ( instance )
+//etag master <field_name>
+{
+  create ( authorization : global );
+  update;
+  delete;
+//  field ( readonly ) Plannumber;
+mapping for zpm_execute_tab
+    {
+        Plannumber = plannumber;
+        Zmonth = zmonth;
+        Deleteflag = deleteflag;
+    }
+}

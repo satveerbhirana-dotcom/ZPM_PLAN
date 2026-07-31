@@ -1,0 +1,7 @@
+@EndUserText.label: 'definition for pm plan'
+define service Zpm_plan_defi {
+  expose ZPM_PLAN;
+  expose ZPLANT_AND_ST_F4;
+  expose zpm_plant        as plantf4;
+  expose zlocation        as locationf4;
+}

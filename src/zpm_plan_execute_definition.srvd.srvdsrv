@@ -1,0 +1,5 @@
+@EndUserText.label: 'ZPM PLAN EXECUTE DEFINITION'
+define service ZPM_PLAN_EXECUTE_DEFINITION {
+  expose ZPM_PLAN_EXECUTE;
+  expose ZPM_EXECUTE_TAB_CDS;
+}

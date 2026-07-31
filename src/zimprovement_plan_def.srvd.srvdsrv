@@ -1,0 +1,4 @@
+@EndUserText.label: 'ZIMPROVEMENT PLAN CDS DEFINITION'
+define service ZIMPROVEMENT_PLAN_DEF {
+  expose ZIMPROVEMENT_PLAN_CDS;
+}
